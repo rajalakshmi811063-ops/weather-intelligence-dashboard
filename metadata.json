@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence Dashboard",
+  "description": "Real-time meteorological intelligence dashboard with city search, 7-day forecasts, interactive temperature and precipitation charts, and weather-driven recommendations powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
